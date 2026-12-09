@@ -249,6 +249,15 @@
       "ink": "#113E0E",
       "deep": "#132E11",
       "text": "#266521"
+    },
+    "kiwi-hotspot": {
+      "hue": 4,
+      "rim": "#A44360",
+      "flesh": "#FF95B3",
+      "core": "#FFEDF3",
+      "ink": "#561A2D",
+      "deep": "#3E1823",
+      "text": "#89334D"
     }
   }
 }

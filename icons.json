@@ -499,6 +499,23 @@
         "deep": "#132E11",
         "text": "#266521"
       }
+    },
+    "kiwi-hotspot": {
+      "wordmark": [
+        "kiwi",
+        "hotspot"
+      ],
+      "description": "Tunnelled Wi-Fi hotspot through kiwi-proxy exits",
+      "repos": [],
+      "colors": {
+        "hue": 4,
+        "rim": "#A44360",
+        "flesh": "#FF95B3",
+        "core": "#FFEDF3",
+        "ink": "#561A2D",
+        "deep": "#3E1823",
+        "text": "#89334D"
+      }
     }
   },
   "kit": {
