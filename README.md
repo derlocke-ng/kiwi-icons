@@ -56,6 +56,7 @@ two, SVG or PNG download.
 | <img src="svg/classic/kiwi-mail-send.svg" width="64" alt="kiwi-mail-send classic"> | <img src="svg/flat/kiwi-mail-send.svg" width="64" alt="kiwi-mail-send flat"> | <img src="svg/night/kiwi-mail-send.svg" width="64" alt="kiwi-mail-send night"> | **kiwi mail send**<br>`kiwi-mail-send`<br>Mail: compose / outgoing |
 | <img src="svg/classic/kiwi-mail-inbox.svg" width="64" alt="kiwi-mail-inbox classic"> | <img src="svg/flat/kiwi-mail-inbox.svg" width="64" alt="kiwi-mail-inbox flat"> | <img src="svg/night/kiwi-mail-inbox.svg" width="64" alt="kiwi-mail-inbox night"> | **kiwi mail inbox**<br>`kiwi-mail-inbox`<br>Mail: inbox / client |
 | <img src="svg/classic/kiwi-proxy.svg" width="64" alt="kiwi-proxy classic"> | <img src="svg/flat/kiwi-proxy.svg" width="64" alt="kiwi-proxy flat"> | <img src="svg/night/kiwi-proxy.svg" width="64" alt="kiwi-proxy night"> | **kiwi proxy**<br>`kiwi-proxy`<br>Proxy / traffic relay |
+| <img src="svg/classic/kiwi-hotspot.svg" width="64" alt="kiwi-hotspot classic"> | <img src="svg/flat/kiwi-hotspot.svg" width="64" alt="kiwi-hotspot flat"> | <img src="svg/night/kiwi-hotspot.svg" width="64" alt="kiwi-hotspot night"> | **kiwi hotspot**<br>`kiwi-hotspot`<br>Tunnelled Wi-Fi hotspot through kiwi-proxy exits |
 
 ## kiwi fox colorways
 

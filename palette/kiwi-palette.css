@@ -180,4 +180,11 @@
   --kiwi-proxy-ink: #113E0E;
   --kiwi-proxy-deep: #132E11;
   --kiwi-proxy-text: #266521;
+
+  --kiwi-hotspot-rim: #A44360;
+  --kiwi-hotspot-flesh: #FF95B3;
+  --kiwi-hotspot-core: #FFEDF3;
+  --kiwi-hotspot-ink: #561A2D;
+  --kiwi-hotspot-deep: #3E1823;
+  --kiwi-hotspot-text: #89334D;
 }
